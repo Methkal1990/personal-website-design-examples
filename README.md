@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Methkal — 30 Design Directions
+
+A personal website for Methkal, built as a showcase of 30 radically different aesthetic directions — all sharing the same content but each with a completely unique visual identity.
+
+## Live Hub
+
+The root page (`/`) serves as a hub linking to all 30 versions. Each version is a self-contained page with its own typography, color palette, layout, animations, and decorative elements.
+
+## Versions
+
+| # | Name | Aesthetic | Fonts |
+|---|------|-----------|-------|
+| 01 | Brutalist | Raw & Unfiltered | Space Mono, JetBrains Mono |
+| 02 | Editorial | Luxury Magazine | Playfair Display, Source Serif 4 |
+| 03 | Cyberpunk | Neon Terminal | Orbitron, Share Tech Mono |
+| 04 | Organic | Nature & Warmth | Caveat, Nunito |
+| 05 | Art Deco | Golden Glamour | Poiret One, Raleway |
+| 06 | Memphis | Bold & Playful | Fredoka, Outfit |
+| 07 | Zen | Japanese Minimal | Zen Kaku Gothic New, Noto Serif JP |
+| 08 | Industrial | Dark Blueprint | Chakra Petch, IBM Plex Mono |
+| 09 | Aurora | Gradient Dreams | Sora, DM Sans |
+| 10 | Swiss | Type Authority | Bebas Neue, Barlow |
+| 11 | Pixel | 8-bit Arcade | Press Start 2P, VT323 |
+| 12 | Neomorphism | Soft & Tactile | Quicksand, Inter |
+| 13 | Newspaper | Classic Broadsheet | Old Standard TT, Crimson Pro |
+| 14 | Vaporwave | Retro Nostalgia | Righteous, Poppins |
+| 15 | Moroccan | Ornate Geometry | Amiri, Lato |
+| 16 | Bauhaus | Primary Geometry | Archivo Black, Work Sans |
+| 17 | Cosmic | Deep Space | Exo 2, Manrope |
+| 18 | Noir | Shadow & Mystery | Special Elite, Libre Baskerville |
+| 19 | Groovy | Retro 70s Funk | Bungee Shade, Josefin Sans |
+| 20 | Steampunk | Brass & Clockwork | Cinzel, Inconsolata |
+| 21 | Scandinavian | Nordic Hygge | Cormorant Garamond, Karla |
+| 22 | Underwater | Deep Ocean | Permanent Marker, Comfortaa |
+| 23 | Pop Art | Comic Bold | Bangers, Roboto Condensed |
+| 24 | Medieval | Illuminated Script | MedievalSharp, EB Garamond |
+| 25 | Glitch | Digital Corruption | Silkscreen, Fira Code |
+| 26 | Chalkboard | Classroom Sketch | Patrick Hand, Architects Daughter |
+| 27 | Neon Brutal | Raw & Electric | Anton, Lexend |
+| 28 | Polaroid | Vintage Photo | Sacramento, Montserrat |
+| 29 | Origami | Paper Craft | Gochi Hand, Mulish |
+| 30 | Tropical | Tiki Paradise | Pacifico, Rubik |
+
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to browse all 30 designs.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+All 34 routes (30 versions + hub + internal pages) are statically generated at build time.
